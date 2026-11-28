@@ -1,0 +1,55 @@
+[
+  {
+    "name": "A",
+    "n": 5,
+    "solutions_found": 1,
+    "one_solution": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "mitm_ms": 0.042,
+    "sum_a": 360,
+    "2M_minus_sum_a": -118,
+    "density": 0.7359,
+    "M_over_sum": 0.3361
+  },
+  {
+    "name": "B",
+    "n": 24,
+    "solutions_found": 161,
+    "one_solution": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "mitm_ms": 15.153,
+    "sum_a": 62871,
+    "2M_minus_sum_a": -24535,
+    "density": 2.0077,
+    "M_over_sum": 0.3049
+  }
+]
